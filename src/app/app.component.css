@@ -1,0 +1,14 @@
+.main{
+    background-color: aquamarine;
+    width: 1000px;
+    height: 150px;
+    text-align: center;
+    margin: auto;
+    padding-top: 25px;
+}
+
+h1{color: blue;font-family: Georgia;}
+
+p{
+    color: brown;font-weight: bolder;
+}
